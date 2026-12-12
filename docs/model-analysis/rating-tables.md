@@ -76,6 +76,33 @@ Each entry of `tables` contains:
 :   The variance of the table under the reference measure, and its share of the model's
     variance.
 
+## The structure of the export {#structure}
+
+Illustration:
+```text
+model                                    dict: the whole model
+├── "f0": -2.303                         the intercept
+├── "link": "Log"
+├── "tables": [                          list: one dict per effect, most important first
+│   ├── {                                one effect: driver_age
+│   │     "feature_names": ["driver_age"],
+│   │     "axes": [{"name": "driver_age",
+│   │               "borders": [25.0, 40.0, 60.0],
+│   │               "cells": 5, ...}],
+│   │     "shape": [5],
+│   │     "values":       [0.0, 0.405, -0.020, -0.120, 0.056],
+│   │     "relativities": [1.0, 1.499,  0.980,  0.887, 1.058],   the table of relativities
+│   │     "support":      [0, 812, 2430, 3105, 1653],
+│   │     ...
+│   │   },
+│   ├── { "feature_names": ["region"], ... },
+│   └── { "feature_names": ["driver_age", "region"], "shape": [5, 4], ... }
+│   ]
+└── "factored": [ ... ]                  effects too large to store as a dense table
+```
+
+<!-- Example use: (insert function for view individual table, styled=true, and output) -->
+
 ## How an object finds its cell {#cells}
 
 - A numeric axis with borders $b_0 < b_1 < \ldots < b_{m-1}$ has $m + 2$ cells. Cell 0 holds
