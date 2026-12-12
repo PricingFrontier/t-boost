@@ -121,6 +121,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0 # the semver check needs the release tags
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
       - uses: EmbarkStudios/cargo-deny-action@v2
@@ -129,9 +131,16 @@ jobs:
       - name: crates.io publish dry-run
         run: cargo publish -p t-boost-core --dry-run
       - name: semver check
+        # t-boost-core isn't on crates.io, so its baseline is the last release's git tag.
         run: |
           cargo install cargo-semver-checks --locked
-          cargo semver-checks check-release --package t-boost-core
+          baseline=$(git tag --list 'v[0-9]*' --sort=-version:refname | head -n 1)
+          if [ -z "$baseline" ]; then
+            echo "::error::No release tag (vX.Y.Z) to compare t-boost-core against."
+            exit 1
+          fi
+          echo "Comparing t-boost-core with ${baseline}"
+          cargo semver-checks check-release --package t-boost-core --baseline-rev "$baseline"
 
   internal-preflight:
     name: internal M6 preflight
