@@ -78,30 +78,34 @@ Each entry of `tables` contains:
 
 ## The structure of the export {#structure}
 
-Illustration:
+In outline, for a model with main effects for `driver_age` and `region` and their interaction:
+
 ```text
-model                                    dict: the whole model
-├── "f0": -2.303                         the intercept
+tables                              the export: a dict
+├── "f0": -2.303                    the intercept
 ├── "link": "Log"
-├── "tables": [                          list: one dict per effect, most important first
-│   ├── {                                one effect: driver_age
+├── ...                             objective, reference_measure, ...
+├── "tables": [                     one per effect, largest sobol first
+│   ├── {                           one effect: driver_age
 │   │     "feature_names": ["driver_age"],
 │   │     "axes": [{"name": "driver_age",
 │   │               "borders": [25.0, 40.0, 60.0],
 │   │               "cells": 5, ...}],
 │   │     "shape": [5],
-│   │     "values":       [0.0, 0.405, -0.020, -0.120, 0.056],
-│   │     "relativities": [1.0, 1.499,  0.980,  0.887, 1.058],   the table of relativities
+│   │     "values":       [0.182, 0.405, -0.020, -0.120, 0.056],
+│   │     "relativities": [1.200, 1.499,  0.980,  0.887, 1.058],
 │   │     "support":      [0, 812, 2430, 3105, 1653],
 │   │     ...
 │   │   },
 │   ├── { "feature_names": ["region"], ... },
 │   └── { "feature_names": ["driver_age", "region"], "shape": [5, 4], ... }
 │   ]
-└── "factored": [ ... ]                  effects too large to store as a dense table
+└── "factored": [ ... ]             effects too large for a dense table
 ```
 
-<!-- Example use: (insert function for view individual table, styled=true, and output) -->
+Cell 0 of `driver_age` is its missing-value cell. No training object had a missing age, so its
+support is 0, yet it still has a value: a policy with a missing age would be charged ×1.200. The
+model report flags such cells (see [the review flags](model-report.md#the-review-flags)).
 
 ## How an object finds its cell {#cells}
 
