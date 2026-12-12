@@ -190,7 +190,11 @@ jobs:
         with:
           python-version: "3.10"
       - uses: dtolnay/rust-toolchain@stable
+      # One cache per wheel: the Linux wheels build in different containers, and a target/
+      # one container built (its build scripts linked against its glibc) breaks another.
       - uses: Swatinem/rust-cache@v2
+        with:
+          key: ${{ matrix.artifact }}
       - name: Build Linux wheel
         if: startsWith(matrix.os, 'ubuntu')
         uses: PyO3/maturin-action@v1
