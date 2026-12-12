@@ -29,13 +29,13 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, ubuntu-24.04-arm, macos-14, windows-latest]
+        os: [ubuntu-latest, ubuntu-24.04-arm, macos-15, windows-latest]
         rust: [stable, "1.85.0"]
     defaults:
       run:
         shell: bash
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: dtolnay/rust-toolchain@master
         with:
           toolchain: ${{ matrix.rust }}
@@ -80,7 +80,7 @@ jobs:
     name: target-cpu=x86-64-v3 vs portable baseline (byte-identical canary)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
       - name: Check host CPU supports AVX2 (the x86-64-v3 floor)
@@ -120,7 +120,7 @@ jobs:
     name: supply chain + publish dry-run
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
       - uses: EmbarkStudios/cargo-deny-action@v2
@@ -137,12 +137,12 @@ jobs:
     name: internal M6 preflight
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
       - name: Release preflight artifact
         run: cargo run -p xtask -- release-preflight --seed 7 --output target/release-preflight.json
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: release-preflight
           path: target/release-preflight.json
@@ -169,15 +169,15 @@ jobs:
           - os: macos-15-intel
             target: x86_64
             artifact: macos-x86_64
-          - os: macos-14
+          - os: macos-15
             target: aarch64
             artifact: macos-aarch64
           - os: windows-latest
             target: x64
             artifact: windows-x64
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.10"
       - uses: dtolnay/rust-toolchain@stable
@@ -223,7 +223,7 @@ jobs:
           np.testing.assert_array_equal(pred, restored.predict(x))
           assert model.tables(x)
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: wheels-${{ matrix.artifact }}
           path: dist/*
