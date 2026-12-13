@@ -137,6 +137,15 @@ The report is a single HTML page with seven tabs. Each tab answers a different q
 | [Build](#build) | See how the model was pruned, smoothed and trained |
 | [Checks](#checks) | Review flags, data checks and model settings |
 
+### Try the example report
+
+The example below is a claim frequency model fitted on the public French motor dataset
+(freMTPL). Scroll inside it, or
+[open it full screen](../assets/model_report_demo.html){target=_blank}.
+
+<iframe src="../../assets/model_report_demo.html" title="Example model report" loading="lazy"
+        style="width:100%; height:720px; border:1px solid var(--md-default-fg-color--lightest); border-radius:4px;"></iframe>
+
 ### Features on every tab
 
 - **Dataset switch.** Select the dataset to show in colour. The report opens on the last dataset
