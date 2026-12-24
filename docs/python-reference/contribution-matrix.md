@@ -1,5 +1,7 @@
 # ContributionMatrix
 
+[See Prediction contributions for more information](../model-analysis/contributions.md){ .md-button .tb-info }
+
 ```python
 class ContributionMatrix
 ```

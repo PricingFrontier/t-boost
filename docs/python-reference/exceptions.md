@@ -1,5 +1,7 @@
 # Exceptions and warnings
 
+[See Quick start for more information](../quickstart.md){ .md-button .tb-info }
+
 All errors raised by t-boost derive from `TBoostError`:
 
 ```python

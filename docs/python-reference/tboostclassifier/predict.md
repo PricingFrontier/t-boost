@@ -1,4 +1,10 @@
+---
+indent: nested
+---
+
 # predict
+
+[See Regular prediction for more information](../../features/prediction.md){ .md-button .tb-info }
 
 Apply the model to the given dataset to predict the class labels.
 

@@ -1,5 +1,7 @@
 # Interaction settings
 
+[See Model architectures for more information](../features/training.md){ .md-button .tb-info }
+
 These parameters control which interactions the trees build. The highest interaction order is
 set by [`max_interaction_order`](common.md#max_interaction_order) and the resolution of the
 trees by [`max_depth`](common.md#max_depth). See

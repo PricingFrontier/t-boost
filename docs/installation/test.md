@@ -14,3 +14,5 @@ fit_model = model.fit(dataset, train_labels)
 
 print(fit_model.predict(dataset))
 ```
+
+Next, see [Quick start](../quickstart.md) for examples of training and applying a model.

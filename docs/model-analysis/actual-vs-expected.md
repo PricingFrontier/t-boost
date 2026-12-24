@@ -19,7 +19,8 @@ for factor in ae:
 ```
 
 If the model was trained with a sample weight, an exposure or an offset, pass them explicitly,
-even on the training data. See [actual_vs_expected](../python-reference/tboostregressor/actual_vs_expected.md).
+even on the training data. See actual_vs_expected ([TBoostRegressor](../python-reference/tboostregressor/actual_vs_expected.md),
+[TBoostClassifier](../python-reference/tboostclassifier/actual_vs_expected.md)).
 
 ## Multiclassification {#multiclassification}
 
@@ -29,7 +30,8 @@ $actual = \sum w_i [t_i = class]$ and $expected = \sum w_i P_i(class)$.
 
 ## Model report {#model-report}
 
-[pricing_report](../python-reference/tboostregressor/pricing_report.md) and
-[html_report](../python-reference/tboostregressor/html_report.md) put the actual versus expected
+pricing_report ([TBoostRegressor](../python-reference/tboostregressor/pricing_report.md),
+[TBoostClassifier](../python-reference/tboostclassifier/pricing_report.md)) and html_report
+([TBoostRegressor](../python-reference/tboostregressor/html_report.md), [TBoostClassifier](../python-reference/tboostclassifier/html_report.md)) put the actual versus expected
 of one or two datasets, with a z-score per level, beside the fit metrics, the structure and the
 review flags. See [Model report](model-report.md).

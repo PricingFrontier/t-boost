@@ -1,5 +1,7 @@
 # Categorical features settings
 
+[See Categorical features for more information](../features/categorical-features.md){ .md-button .tb-info }
+
 These parameters control how categorical features are transformed to numerical features. See
 [Categorical features](../features/categorical-features.md) and
 [Transforming categorical features to numerical features](../algorithm/categorical-features.md)

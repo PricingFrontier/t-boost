@@ -1,5 +1,7 @@
 # Performance settings
 
+[See Parameter tuning for more information](../parameter-tuning.md){ .md-button .tb-info }
+
 ## n_jobs {#n_jobs}
 
 #### Description

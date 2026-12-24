@@ -1,0 +1,12 @@
+{#-
+  A page whose front matter sets "indent: nested" gets a marker that section-indent.js reads: the
+  content under each level-3 heading is indented one level further than the heading.
+-#}
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  {% if page and page.meta and page.meta.indent == "nested" %}
+    <meta name="tb-indent" content="nested">
+  {% endif %}
+{% endblock %}

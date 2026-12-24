@@ -1,5 +1,7 @@
 # actual_vs_expected
 
+[See Actual versus expected for more information](../../model-analysis/actual-vs-expected.md){ .md-button .tb-info }
+
 Calculate actual versus expected totals by rating-factor level, for every feature.
 
 This shows where observed and predicted totals differ. For each feature, the objects are

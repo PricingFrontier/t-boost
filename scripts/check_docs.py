@@ -7,7 +7,7 @@ the settings pages instead of being written by hand:
 * ``docs/_snippets/tboost{regressor,classifier}_signature.md``, the class signatures shown on
   the class reference pages, generated from the constructor;
 * ``docs/training-parameters/index.md``, the overview, generated from the first paragraph of
-  each entry on the settings pages.
+  each entry on the settings pages, with each settings page's entries in a collapsible section.
 
 ``check`` (what the Docs workflow runs) fails when a constructor parameter has no entry under
 ``docs/training-parameters/``, has more than one, or documents a default that differs from the
@@ -42,7 +42,9 @@ PAGES = (
     "pruning", "pruning-fold-vote", "banding", "graduation", "purification",
     "multiclassification", "performance", "advanced",
 )
-OVERVIEW_HEAD = """# Overview
+OVERVIEW_HEAD = """# Training Parameters Overview
+
+[See Model architectures for more information](../features/training.md){ .md-button .tb-info }
 
 These parameters are for the Python package classes `TBoostRegressor` and `TBoostClassifier`.
 Both classes accept the same parameters; only the default value of `objective` differs.
@@ -108,7 +110,10 @@ def _overview() -> str:
     for page in PAGES:
         text = (PARAM_DIR / f"{page}.md").read_text(encoding="utf-8")
         title = text.splitlines()[0].removeprefix("# ")
+        # Each settings group is a collapsible section whose summary is its heading.
+        out.append('<details class="tb-section" markdown="block">\n<summary markdown="block">\n')
         out.append(f"## [{title}]({page}.md)\n")
+        out.append("</summary>\n")
         for match in _ENTRY.finditer(text):
             name, body = match.groups()
             alias = re.search(r"^_Alias:_ .+$", body, re.M)
@@ -124,6 +129,7 @@ def _overview() -> str:
                 out.append(alias.group(0) + "\n")
             for paragraph in lead:
                 out.append(re.sub(r"\]\(#(\w+)\)", rf"]({page}.md#\1)", paragraph) + "\n")
+        out.append("</details>\n")
     return "\n".join(out)
 
 

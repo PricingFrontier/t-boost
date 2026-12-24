@@ -1,5 +1,7 @@
 # html_report
 
+[See Model report for more information](../../model-analysis/model-report.md){ .md-button .tb-info }
+
 Return the model report as one self-contained HTML page: everything needed to judge how well the
 model fits, its structure, its pruning, every rating factor and interaction, and the review
 flags, in tabs led by a one-screen overview.

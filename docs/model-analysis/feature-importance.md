@@ -35,5 +35,14 @@ share of every table that involves the feature, split equally among the table's 
 - The split of interactions is the same as the Shapley split of
   [prediction contributions](contributions.md#by-feature).
 
-The importances are available in the `feature_importances_` attribute, and each table's share in
-the `sobol` field of the [exported tables](rating-tables.md).
+The importances are available in the `feature_importances_` attribute
+([TBoostRegressor](../python-reference/tboostregressor/attributes.md#feature_importances_),
+[TBoostClassifier](../python-reference/tboostclassifier/attributes.md#feature_importances_)), and
+each table's share in the `sobol` field of the [exported tables](rating-tables.md).
+
+## Usage examples {#usage-examples}
+
+```python
+for name, importance in zip(model.feature_names_in_, model.feature_importances_):
+    print(f"{name}: {importance:.3f}")
+```

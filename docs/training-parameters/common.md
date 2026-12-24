@@ -1,5 +1,7 @@
 # Common parameters
 
+[See Model architectures for more information](../features/training.md){ .md-button .tb-info }
+
 ## objective {#objective}
 
 #### Description

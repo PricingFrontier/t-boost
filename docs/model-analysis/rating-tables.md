@@ -101,8 +101,6 @@ model                                    dict: the whole model
 └── "factored": [ ... ]                  effects too large to store as a dense table
 ```
 
-<!-- Example use: (insert function for view individual table, styled=true, and output) -->
-
 ## How an object finds its cell {#cells}
 
 - A numeric axis with borders $b_0 < b_1 < \ldots < b_{m-1}$ has $m + 2$ cells. Cell 0 holds

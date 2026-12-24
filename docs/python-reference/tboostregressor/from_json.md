@@ -1,4 +1,10 @@
+---
+indent: nested
+---
+
 # from_json
+
+[See Saving and loading models for more information](../../features/saving-models.md){ .md-button .tb-info }
 
 Load a model from the JSON document written by [to_json](to_json.md). This is a class method.
 

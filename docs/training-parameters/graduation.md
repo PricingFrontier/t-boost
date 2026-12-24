@@ -1,5 +1,7 @@
 # Graduation settings
 
+[See Parameter tuning for more information](../parameter-tuning.md){ .md-button .tb-info }
+
 Finally, the deployed tables are smoothed with Whittaker-Henderson graduation, the actuarial
 smoother for rating factors. Each table picks its own strength by generalized cross-validation
 (GCV), so a table whose roughness is real shape is left untouched. No objects are held out for

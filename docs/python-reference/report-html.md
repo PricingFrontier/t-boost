@@ -1,4 +1,10 @@
+---
+indent: nested
+---
+
 # report_html
+
+[See Model report for more information](../model-analysis/model-report.md){ .md-button .tb-info }
 
 Render a model report returned by `pricing_report` as one self-contained HTML page.
 

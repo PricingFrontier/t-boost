@@ -20,55 +20,54 @@ tables = model.tables(train_data)   # the model, as rating tables
 
 <div class="grid cards" markdown>
 
--   :material-download: **Installation**
+-   :material-download: **[Installation and quick start](installation/index.md)**
 
     ---
 
-    - [Python package installation](installation/index.md)
+    Install the package, check that it works and train a first model.
+
+    - [Install from PyPI](installation/pip-install.md)
     - [Quick start](quickstart.md)
-    - [Build from source](installation/build-from-source.md)
 
--   :material-school: **Training**
+-   :material-school: **[Model architectures](model-architectures/index.md)**
 
     ---
+
+    Set up and train a model, and tune it.
 
     - [Training](features/training.md)
-    - [Training parameters](training-parameters/index.md)
-    - [Using early stopping](features/early-stopping.md)
-    - [Categorical features](features/categorical-features.md)
-    - [Exposure and offsets](features/exposure.md)
-    - [Panel data](features/panel-data.md)
+    - [Objectives and metrics](objectives/index.md)
+    - [Parameter tuning](parameter-tuning.md)
 
--   :material-table: **Rating tables**
+-   :material-table: **[Model evaluation](model-evaluation/index.md)**
 
     ---
+
+    Measure the fit and read the rating tables, contributions and reports.
 
     - [Rating tables](model-analysis/rating-tables.md)
-    - [Prediction contributions](model-analysis/contributions.md)
-    - [Feature importance](model-analysis/feature-importance.md)
-    - [Actual versus expected](model-analysis/actual-vs-expected.md)
+    - [Model report](model-analysis/model-report.md)
 
--   :material-play-circle: **Applying models**
+-   :material-play-circle: **[Deployment](deployment/index.md)**
 
     ---
+
+    Apply a model to new data, and save and load it.
 
     - [Regular prediction](features/prediction.md)
     - [Saving and loading models](features/saving-models.md)
 
--   :material-function-variant: **Metrics**
+-   :material-book-open-variant: **[Algorithm details](algorithm/index.md)**
 
     ---
 
-    - [Objectives and metrics](objectives/index.md)
-    - [t_boost.metrics](python-reference/metrics.md)
+    The theory: how the trees are grown and turned into rating tables.
 
--   :material-book-open-variant: **Educational materials**
+-   :material-language-python: **[Python package](python-reference/index.md)**
 
     ---
 
-    - [How training is performed](algorithm/index.md)
-    - [Pruning, banding and graduation](algorithm/readable-tables.md)
-    - [Parameter tuning](parameter-tuning.md)
+    Every class, method, function and parameter, in the same four sections.
 
 </div>
 
@@ -85,4 +84,7 @@ tables = model.tables(train_data)   # the model, as rating tables
 - **The tables are the model.** A saved model is stored as its rating tables, so what you
   review is exactly what gets deployed.
 
-See [How training is performed](algorithm/index.md) for details.
+See [How training is performed](algorithm/index.md#how-training-is-performed) and
+[Decomposing the trees into rating tables](algorithm/decomposition.md) for details.
+
+To report a problem or contribute, see [Development and contributions](development.md).

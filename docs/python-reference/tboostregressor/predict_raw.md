@@ -1,4 +1,10 @@
+---
+indent: nested
+---
+
 # predict_raw
+
+[See Regular prediction for more information](../../features/prediction.md){ .md-button .tb-info }
 
 Apply the model to the given dataset and return the raw score: the prediction on the link scale,
 before the inverse of the link function is applied.

@@ -1,5 +1,7 @@
 # Advanced settings
 
+[See Parameter tuning for more information](../parameter-tuning.md){ .md-button .tb-info }
+
 These parameters are rarely needed. None of them is supported for multiclassification: setting
 one away from its default for a model with three or more classes raises an error.
 

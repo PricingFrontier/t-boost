@@ -1,5 +1,7 @@
 # Purification settings
 
+[See Rating tables for more information](../model-analysis/rating-tables.md){ .md-button .tb-info }
+
 The rating tables are purified against a reference measure: each table is centred so that its
 weighted mean along every axis is zero under that measure. The measure decides which table owns
 the part of the score that could sit in more than one table. See

@@ -1,0 +1,121 @@
+/* The current page, last in the breadcrumb trail: plain text, not a link. */
+.md-path__current {
+  color: var(--md-default-fg-color);
+}
+
+/* "See ... for more information", under the title of every Python package page. */
+.md-typeset .md-button.tb-info {
+  padding: 0;
+  border: none;
+  font-size: 0.7rem;
+}
+.md-typeset .md-button.tb-info:hover,
+.md-typeset .md-button.tb-info:focus {
+  background: none;
+  color: var(--md-accent-fg-color);
+  text-decoration: underline;
+}
+
+/* Python package class pages: Attributes and Methods are collapsible sections whose summary is the
+   section heading. Material draws every <details> as a coloured admonition box; these undo that so
+   the section reads as a plain heading with an arrow beside it. */
+.md-typeset details.tb-section {
+  margin: 1.6em 0 0;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  font-size: inherit;
+}
+.md-typeset details.tb-section > summary {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  font-weight: inherit;
+  cursor: pointer;
+  list-style: none;
+}
+.md-typeset details.tb-section > summary::-webkit-details-marker {
+  display: none;
+}
+.md-typeset details.tb-section > summary::after {
+  content: none;
+}
+.md-typeset details.tb-section > summary::before {
+  content: "";
+  position: static;
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  background-color: currentcolor;
+  -webkit-mask: var(--md-details-icon) center / contain no-repeat;
+  mask: var(--md-details-icon) center / contain no-repeat;
+  transform: none;
+  transition: transform 0.25s;
+}
+.md-typeset details.tb-section[open] > summary::before {
+  transform: rotate(90deg);
+}
+.md-typeset details.tb-section > summary:focus-visible {
+  outline: 0.1rem solid var(--md-accent-fg-color);
+  outline-offset: 0.2rem;
+}
+.md-typeset details.tb-section > summary h2 {
+  margin: 0;
+}
+.md-typeset details.tb-section:not([open]) {
+  padding-bottom: 0;
+}
+
+/* The filter over the Methods list. */
+.md-typeset .tb-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em;
+  margin: 1em 0 0.5em;
+}
+.md-typeset .tb-filter[hidden] {
+  display: none;
+}
+.md-typeset .tb-filter button {
+  padding: 0.25em 0.9em;
+  border: 0.05rem solid var(--md-primary-fg-color);
+  border-radius: 1em;
+  color: var(--md-primary-fg-color);
+  font-size: 0.7rem;
+  cursor: pointer;
+}
+.md-typeset .tb-filter button[aria-pressed="true"] {
+  background-color: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+}
+
+/* Python package and training parameter pages: the content under a heading, indented with a faint
+   line down the indent (wrapped by section-indent.js). */
+.md-typeset .tb-indent {
+  margin: 0.8em 0 1.2em 0.2rem;
+  padding-left: 0.9rem;
+  border-left: 0.05rem solid var(--md-default-fg-color--lightest);
+}
+.md-typeset .tb-indent > :first-child {
+  margin-top: 0;
+}
+.md-typeset .tb-indent > :last-child {
+  margin-bottom: 0;
+}
+/* An entry (a heading that is a link, with its description): no margin between consecutive entries,
+   so the line down the indent is unbroken; padding keeps them apart. */
+.md-typeset .tb-indent.tb-entry {
+  margin: 0 0 0 0.2rem;
+  padding-top: 0.6em;
+  padding-bottom: 0.6em;
+}
+/* On a nested page, the indent inside an entry, under its heading. */
+.md-typeset .tb-entry > .tb-indent {
+  margin: 0.6em 0 0 0.2rem;
+}

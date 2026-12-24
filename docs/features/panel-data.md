@@ -16,3 +16,9 @@ Whole groups are then assigned to one side of every internal split: the validati
 early stopping, the bag samples and their out-of-bag objects, and the pruning folds.
 The `groups` column is not used as a feature. A grouping in which every group has one object is
 the same as no grouping.
+
+See the `groups` parameter of `fit`
+([TBoostRegressor](../python-reference/tboostregressor/fit.md#groups),
+[TBoostClassifier](../python-reference/tboostclassifier/fit.md#groups)), and
+[Early stopping](early-stopping.md) and
+[Pruning settings](../training-parameters/pruning.md) for the splits it affects.

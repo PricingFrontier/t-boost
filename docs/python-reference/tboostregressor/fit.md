@@ -1,4 +1,10 @@
+---
+indent: nested
+---
+
 # fit
+
+[See Model architectures for more information](../../features/training.md){ .md-button .tb-info }
 
 Train a model.
 

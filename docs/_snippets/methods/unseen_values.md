@@ -1,5 +1,7 @@
 # unseen_values
 
+[See Categorical features for more information](../../features/categorical-features.md){ .md-button .tb-info }
+
 Count the categorical values in the dataset that are absent from the training data.
 
 These are the values the [`unknown_category`](../../training-parameters/categorical.md#unknown_category)

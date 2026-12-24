@@ -1,0 +1,32 @@
+{#-
+  Material's breadcrumb trail, ending with the current page as plain text. On a section's index
+  page the section crumb is that same page, so it is shown as the current page instead.
+-#}
+{% import "partials/path-item.html" as item with context %}
+{% if page.meta and page.meta.hide %}
+  {% set hidden = "hidden" if "path" in page.meta.hide %}
+{% endif %}
+{% set ancestors = page.ancestors | reverse | list %}
+{% set parent = page.parent %}
+{% set is_section_index = parent and (parent.children | first) == page %}
+{% if is_section_index %}
+  {% set ancestors = ancestors[:-1] %}
+  {% set current = parent.title %}
+{% else %}
+  {% set current = page.title %}
+{% endif %}
+{% if nav.homepage and not page.is_homepage %}
+  <nav class="md-path" aria-label="{{ lang.t('nav') }}" {{ hidden }}>
+    <ol class="md-path__list">
+      {{ item.render(nav.homepage) }}
+      {% for nav_item in ancestors %}
+        {{ item.render(nav_item) }}
+      {% endfor %}
+      <li class="md-path__item">
+        <span class="md-path__current" aria-current="page">
+          <span class="md-ellipsis">{{ current }}</span>
+        </span>
+      </li>
+    </ol>
+  </nav>
+{% endif %}

@@ -1,4 +1,10 @@
+---
+indent: nested
+---
+
 # decision_function
+
+[See Regular prediction for more information](../../features/prediction.md){ .md-button .tb-info }
 
 Apply the model to the given dataset and return the raw score: the prediction on the link
 (logit) scale, before the sigmoid or the softmax is applied.

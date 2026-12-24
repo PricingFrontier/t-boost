@@ -1,5 +1,7 @@
 # Quantization settings
 
+[See Model architectures for more information](../features/training.md){ .md-button .tb-info }
+
 Before the training, every numerical feature is quantized into bins, and the trees only split
 on bin borders. Missing values get a bin of their own (see
 [Missing values processing](../algorithm/missing-values.md)).
