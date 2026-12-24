@@ -1,5 +1,7 @@
 # set_params
 
+[See Parameter tuning for more information](../../parameter-tuning.md){ .md-button .tb-info }
+
 Set the training parameters.
 
 ## Method call format {#call-format}

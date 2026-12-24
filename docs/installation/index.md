@@ -35,3 +35,5 @@ To install the Python package:
     that are installed automatically because it is not needed for other functionality.
 
 1. (Optionally) [Test t-boost](test.md).
+
+To work on t-boost itself, see [Development and contributions](../development.md).

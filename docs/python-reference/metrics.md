@@ -1,4 +1,10 @@
+---
+indent: nested
+---
+
 # metrics
+
+[See Model evaluation: Metrics for more information](../model-evaluation/index.md#metrics){ .md-button .tb-info }
 
 The `t_boost.metrics` module calculates metrics separately from the training. It needs only
 NumPy: no scikit-learn.

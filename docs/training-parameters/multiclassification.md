@@ -1,5 +1,7 @@
 # Multiclassification settings
 
+[See Multiclassification for more information](../objectives/multiclassification.md){ .md-button .tb-info }
+
 These parameters are used only by `TBoostClassifier` with three or more classes, and only when
 the tables are selected by the `fold_vote` selector (`prune_selector="fold_vote"`). Setting one
 of them away from its default for a regression or binary classification model raises an error

@@ -1,5 +1,7 @@
 # Pruning settings
 
+[See Parameter tuning for more information](../parameter-tuning.md){ .md-button .tb-info }
+
 After the training, t-boost selects which tables to deploy and drops the rest. See
 [Pruning, banding and graduation](../algorithm/readable-tables.md) for details.
 

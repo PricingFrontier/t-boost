@@ -1,5 +1,7 @@
 # get_params
 
+[See Parameter tuning for more information](../../parameter-tuning.md){ .md-button .tb-info }
+
 Return the values of all training parameters, as passed to the constructor or to
 [set_params](set_params.md).
 

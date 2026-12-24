@@ -1,4 +1,10 @@
+---
+indent: nested
+---
+
 # recommended_recipe
+
+[See Parameter tuning for more information](../parameter-tuning.md){ .md-button .tb-info }
 
 Return an estimator configured with the benchmark recipe.
 

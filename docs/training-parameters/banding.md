@@ -1,5 +1,7 @@
 # Banding settings
 
+[See Parameter tuning for more information](../parameter-tuning.md){ .md-button .tb-info }
+
 Each deployed interaction table is condensed into a small product grid of bands.
 Adjacent cells are merged where the model barely distinguishes them, cheapest merge first. Every
 table that contains a feature cuts it at the same nested places, so the bands line up across

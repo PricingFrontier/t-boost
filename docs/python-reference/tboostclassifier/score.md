@@ -1,4 +1,10 @@
+---
+indent: nested
+---
+
 # score
+
+[See Model evaluation for more information](../../model-evaluation/index.md){ .md-button .tb-info }
 
 Calculate the Accuracy metric for the objects in the given dataset.
 

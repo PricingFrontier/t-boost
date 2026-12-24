@@ -6,8 +6,8 @@ model as bytes or as a string, which you store where you need.
 
 | Method | Format | Load with |
 |--------|--------|-----------|
-| [to_bytes](../python-reference/tboostregressor/to_bytes.md) | compact binary | [from_bytes](../python-reference/tboostregressor/from_bytes.md) |
-| [to_json](../python-reference/tboostregressor/to_json.md) | JSON, diffable and readable without t-boost | [from_json](../python-reference/tboostregressor/from_json.md) |
+| to_bytes ([TBoostRegressor](../python-reference/tboostregressor/to_bytes.md), [TBoostClassifier](../python-reference/tboostclassifier/to_bytes.md)) | compact binary | from_bytes ([TBoostRegressor](../python-reference/tboostregressor/from_bytes.md), [TBoostClassifier](../python-reference/tboostclassifier/from_bytes.md)) |
+| to_json ([TBoostRegressor](../python-reference/tboostregressor/to_json.md), [TBoostClassifier](../python-reference/tboostclassifier/to_json.md)) | JSON, diffable and readable without t-boost | from_json ([TBoostRegressor](../python-reference/tboostregressor/from_json.md), [TBoostClassifier](../python-reference/tboostclassifier/from_json.md)) |
 
 `from_bytes` and `from_json` are class methods of `TBoostRegressor` and `TBoostClassifier`.
 

@@ -1,4 +1,6 @@
-# How training is performed
+# Algorithm details
+
+## How training is performed {#how-training-is-performed}
 
 The goal of training is to select the *model* $y$, depending on a set of *features* $x_{i}$,
 that best solves the given problem (regression, classification, or multiclassification) for any
@@ -28,7 +30,11 @@ Building stages for a single tree:
    multiplied by the learning rate before the tree is added to the model.
 
 By default several models (bags) are trained this way, each on its own sample of the objects
-(see [Bagging](bagging.md)). Then the model is turned into the deployed set of rating tables:
+(see [Bagging](bagging.md)). 
+
+## What happens next
+
+The model is then turned into the deployed set of rating tables:
 
 1. [Decomposing the trees into rating tables](decomposition.md): the averaged trees are
    rewritten exactly as an intercept plus one table per main effect and per interaction.

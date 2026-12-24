@@ -1,5 +1,7 @@
 # Attributes
 
+[See Model architectures for more information](../../features/training.md){ .md-button .tb-info }
+
 ## classes_ {#classes_}
 
 #### Purpose

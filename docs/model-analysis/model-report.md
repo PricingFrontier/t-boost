@@ -14,11 +14,13 @@ production:
 
 There are three ways to produce it:
 
-- [pricing_report](../python-reference/tboostregressor/pricing_report.md): the report as a
+- pricing_report ([TBoostRegressor](../python-reference/tboostregressor/pricing_report.md),
+  [TBoostClassifier](../python-reference/tboostclassifier/pricing_report.md)): the report as a
   JSON-serializable dictionary, the record to keep beside the model;
 - [report_html](../python-reference/report-html.md): a report rendered as one self-contained
   HTML page;
-- [html_report](../python-reference/tboostregressor/html_report.md): both in one call.
+- html_report ([TBoostRegressor](../python-reference/tboostregressor/html_report.md),
+  [TBoostClassifier](../python-reference/tboostclassifier/html_report.md)): both in one call.
 
 ```python
 import json

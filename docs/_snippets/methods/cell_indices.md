@@ -1,5 +1,7 @@
 # cell_indices
 
+[See Rating tables for more information](../../model-analysis/rating-tables.md){ .md-button .tb-info }
+
 Return the rating-table cell every object falls in, for every deployed dense table.
 
 The cells follow the rules described in

@@ -1,4 +1,10 @@
+---
+indent: nested
+---
+
 # from_bytes
+
+[See Saving and loading models for more information](../../features/saving-models.md){ .md-button .tb-info }
 
 Load a model from the binary format written by [to_bytes](to_bytes.md). This is a class method.
 

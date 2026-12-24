@@ -1,5 +1,7 @@
 # tables
 
+[See Rating tables for more information](../../model-analysis/rating-tables.md){ .md-button .tb-info }
+
 Export the exact rating tables of the model as a JSON document.
 
 The tables are the model: for every object, the intercept plus the values of the cells it falls

@@ -1,5 +1,7 @@
 # Bagging settings
 
+[See Parameter tuning for more information](../parameter-tuning.md){ .md-button .tb-info }
+
 t-boost trains several bags (independent models, each on a sample of the objects) and averages
 them. The average is exact: the averaged rating tables are the average of the bags' tables, so
 the deployed model is still one set of tables. The objects a bag did not see (its out-of-bag

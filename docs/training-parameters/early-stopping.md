@@ -1,5 +1,7 @@
 # Early stopping settings
 
+[See Early stopping for more information](../features/early-stopping.md){ .md-button .tb-info }
+
 Early stopping ends the training of each bag when the deviance of the objective on a
 validation dataset stops improving, and keeps the trees up to the iteration with the best
 deviance. The validation dataset is a fraction of the training objects

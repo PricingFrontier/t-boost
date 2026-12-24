@@ -1,5 +1,7 @@
 # Fold vote pruning settings
 
+[See Parameter tuning for more information](../parameter-tuning.md){ .md-button .tb-info }
+
 These parameters are used only when the tables are selected by the `fold_vote` selector:
 with `prune_selector="fold_vote"`, or when a regression or binary classification fit has no
 out-of-bag objects for the default `ranked_path` selector (for example, with `n_bags=1`). See

@@ -1,4 +1,6 @@
-# Overview
+# Training Parameters Overview
+
+[See Model architectures for more information](../features/training.md){ .md-button .tb-info }
 
 These parameters are for the Python package classes `TBoostRegressor` and `TBoostClassifier`.
 Both classes accept the same parameters; only the default value of `objective` differs.
@@ -6,7 +8,12 @@ Both classes accept the same parameters; only the default value of `objective` d
 `n_trees`, `learning_rate` and `lambda_` can be passed by position. Every other parameter is
 keyword-only.
 
+<details class="tb-section" markdown="block">
+<summary markdown="block">
+
 ## [Common parameters](common.md)
+
+</summary>
 
 ### [objective](common.md#objective)
 
@@ -144,7 +151,14 @@ Recalibrate the raw score $a$ to $b_0 + b_1 \cdot a$ on the validation objects o
 compression of the score scale that shrinkage and early stopping can leave, without changing the
 ranking of the objects or the decomposition into rating tables.
 
+</details>
+
+<details class="tb-section" markdown="block">
+<summary markdown="block">
+
 ## [Early stopping settings](early-stopping.md)
+
+</summary>
 
 ### [validation_fraction](early-stopping.md#validation_fraction)
 
@@ -174,14 +188,28 @@ A single setting for the patience of early stopping. An `int` sets
 [`early_stopping_rounds`](early-stopping.md#early_stopping_rounds), a `float` sets
 [`early_stopping_adaptive`](early-stopping.md#early_stopping_adaptive).
 
+</details>
+
+<details class="tb-section" markdown="block">
+<summary markdown="block">
+
 ## [Quantization settings](quantization.md)
+
+</summary>
 
 ### [max_bin](quantization.md#max_bin)
 
 The maximum number of bins for numerical features, not counting the bin for missing values.
 Allowed values are integers from 2 to 254 inclusively.
 
+</details>
+
+<details class="tb-section" markdown="block">
+<summary markdown="block">
+
 ## [Interaction settings](interaction.md)
+
+</summary>
 
 ### [interaction_gain_hurdle](interaction.md#interaction_gain_hurdle)
 
@@ -207,7 +235,14 @@ A $k$-way table with $k > 3$ is measured against
 $\frac{budget}{table\_budget\_order\_shrink^{k - 3}}$ cells, because a table with more axes is
 harder to read at the same number of cells. 1 turns the shrinking off.
 
+</details>
+
+<details class="tb-section" markdown="block">
+<summary markdown="block">
+
 ## [Categorical features settings](categorical.md)
+
+</summary>
 
 ### [categorical_features](categorical.md#categorical_features)
 
@@ -271,7 +306,14 @@ The minimum number of levels (after rare levels are pooled) a feature must have 
 `class_freq` channels of [`cat_channels`](categorical.md#cat_channels). Features with fewer levels keep the
 target statistic. Used only for multiclassification.
 
+</details>
+
+<details class="tb-section" markdown="block">
+<summary markdown="block">
+
 ## [Bagging settings](bagging.md)
+
+</summary>
 
 ### [n_bags](bagging.md#n_bags)
 
@@ -297,7 +339,14 @@ The adaptive exponent of the penalty of the out-of-bag cell refit. 0 applies the
 penalty to every cell; larger values penalize cells with a strong signal less. Only used when
 [`cell_refit_base`](bagging.md#cell_refit_base) is set.
 
+</details>
+
+<details class="tb-section" markdown="block">
+<summary markdown="block">
+
 ## [Pruning settings](pruning.md)
+
+</summary>
 
 ### [prune](pruning.md#prune)
 
@@ -378,7 +427,14 @@ boxes (regions of the feature space), and each box is one row of its exported ra
 deeper tree contributes more boxes, so `max_depth` mostly multiplies the number of boxes rather
 than the number of tables.
 
+</details>
+
+<details class="tb-section" markdown="block">
+<summary markdown="block">
+
 ## [Fold vote pruning settings](pruning-fold-vote.md)
+
+</summary>
 
 ### [prune_n_folds](pruning-fold-vote.md#prune_n_folds)
 
@@ -450,7 +506,14 @@ build some of the tables the deployed model has, and those tables then get no ev
 fold. With this parameter, the missing tables are given values in each fold by a ridge fit on the
 fold's training objects, so every candidate gets a held-out gain.
 
+</details>
+
+<details class="tb-section" markdown="block">
+<summary markdown="block">
+
 ## [Banding settings](banding.md)
+
+</summary>
 
 ### [band_tolerance](banding.md#band_tolerance)
 
@@ -465,7 +528,14 @@ cap is a budget on banding's cross-fitted estimate of the move's expected cost: 
 would add if the unbanded tables were exactly right, estimated with bands fitted on one half of the
 rows and the move measured on the other. New data can exceed the estimate when the cap is tight.
 
+</details>
+
+<details class="tb-section" markdown="block">
+<summary markdown="block">
+
 ## [Graduation settings](graduation.md)
+
+</summary>
 
 ### [graduate](graduation.md#graduate)
 
@@ -483,7 +553,14 @@ The strength, in the range $[0; 1]$, of an additional neighbour smoothing step f
 order 3 to 8 that are stored in factored form. Unlike the smoothing of the dense tables, its
 strength is fixed rather than selected by cross-validation.
 
+</details>
+
+<details class="tb-section" markdown="block">
+<summary markdown="block">
+
 ## [Purification settings](purification.md)
+
+</summary>
 
 ### [ref_measure](purification.md#ref_measure)
 
@@ -496,7 +573,14 @@ training data's mass. It is spread evenly over the cells of each axis so that ev
 strictly positive. The value must be finite and positive. Used only with
 `ref_measure="exposure"`.
 
+</details>
+
+<details class="tb-section" markdown="block">
+<summary markdown="block">
+
 ## [Multiclassification settings](multiclassification.md)
+
+</summary>
 
 ### [multiclass_prune_cv](multiclassification.md#multiclass_prune_cv)
 
@@ -520,7 +604,14 @@ The selection rule, in standard errors of the held-out deviance estimate. 0 sele
 the lowest held-out deviance; larger values (for example, the classic one-standard-error rule,
 1.0) prune more aggressively and trade deviance for a smaller model.
 
+</details>
+
+<details class="tb-section" markdown="block">
+<summary markdown="block">
+
 ## [Performance settings](performance.md)
+
+</summary>
 
 ### [n_jobs](performance.md#n_jobs)
 
@@ -543,7 +634,14 @@ Update the predicted mean $\mu = e^{a}$ of a `poisson` model incrementally from 
 the next instead of recalculating it. This is faster, and the predictions differ from the exact
 path by about $10^{-9}$ to $10^{-6}$.
 
+</details>
+
+<details class="tb-section" markdown="block">
+<summary markdown="block">
+
 ## [Advanced settings](advanced.md)
+
+</summary>
 
 ### [lambda_scale_invariant](advanced.md#lambda_scale_invariant)
 
@@ -575,3 +673,5 @@ raises an error.
 
 Deprecated, and without effect: the deployed model is always trained on all objects. Setting it
 to `True` raises an error. It will be removed in a future release.
+
+</details>

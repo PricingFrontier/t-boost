@@ -1,5 +1,7 @@
 # check_bindings
 
+[See Deployment for more information](../../deployment/index.md){ .md-button .tb-info }
+
 Raise an error if a parameter set away from its default had no effect on the fit.
 
 This is the strict counterpart of the `binding_report_` attribute, for a model whose parameters

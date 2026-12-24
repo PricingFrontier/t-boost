@@ -1,5 +1,7 @@
 # to_json
 
+[See Saving and loading models for more information](../../features/saving-models.md){ .md-button .tb-info }
+
 Serialize the trained model to a JSON document.
 
 The document holds the training parameters, the fitted metadata and the model (its rating

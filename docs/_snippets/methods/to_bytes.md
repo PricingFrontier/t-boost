@@ -1,5 +1,7 @@
 # to_bytes
 
+[See Saving and loading models for more information](../../features/saving-models.md){ .md-button .tb-info }
+
 Serialize the trained model to a compact binary format.
 
 The result holds the training parameters, the fitted metadata and the model (its rating tables),

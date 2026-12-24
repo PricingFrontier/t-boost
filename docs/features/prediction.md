@@ -8,6 +8,8 @@ matter.
 
 ### [TBoostRegressor](../python-reference/tboostregressor/index.md)
 
+<div class="tb-indent" markdown="block">
+
 **Method** [predict](../python-reference/tboostregressor/predict.md)
 
 **Description**
@@ -21,7 +23,11 @@ result is the rate per unit of exposure.
 
 Apply the model to the given dataset and return the raw score on the link scale.
 
+</div>
+
 ### [TBoostClassifier](../python-reference/tboostclassifier/index.md)
+
+<div class="tb-indent" markdown="block">
 
 **Method** [predict](../python-reference/tboostclassifier/predict.md)
 
@@ -41,6 +47,8 @@ given classes.
 **Description**
 
 Apply the model to the given dataset and return the raw score on the logit scale.
+
+</div>
 
 ## Usage examples {#usage-examples}
 

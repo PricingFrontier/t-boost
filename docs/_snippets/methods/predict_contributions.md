@@ -1,5 +1,7 @@
 # predict_contributions
 
+[See Prediction contributions for more information](../../model-analysis/contributions.md){ .md-button .tb-info }
+
 Calculate the contribution of each rating table to the prediction for every object.
 
 For every object

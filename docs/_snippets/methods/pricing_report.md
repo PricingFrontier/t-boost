@@ -1,5 +1,7 @@
 # pricing_report
 
+[See Model report for more information](../../model-analysis/model-report.md){ .md-button .tb-info }
+
 Return the model report: fit quality, structure, pruning evidence, rating tables, actual versus
 expected by factor level, drift and review flags, as one JSON-serializable document.
 

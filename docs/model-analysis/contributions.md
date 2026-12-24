@@ -47,6 +47,8 @@ for term in row["contributions"]:
     print(term["term"], term["feature_value"], term["contribution"])
 ```
 
-See [predict_contributions](../python-reference/tboostregressor/predict_contributions.md) for the
+See predict_contributions
+([TBoostRegressor](../python-reference/tboostregressor/predict_contributions.md),
+[TBoostClassifier](../python-reference/tboostclassifier/predict_contributions.md)) for the
 parameters and the output formats. The output matches rustystats'
 `GLMModel.predict_contributions`.

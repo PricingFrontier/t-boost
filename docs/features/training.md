@@ -7,6 +7,8 @@ t-boost provides two classes for training a model. Both accept polars `DataFrame
 
 ### [TBoostRegressor](../python-reference/tboostregressor/index.md)
 
+<div class="tb-indent" markdown="block">
+
 **Class purpose**
 
 Training and applying regression models: `squared_error`, `poisson`, `gamma` and `tweedie`.
@@ -15,7 +17,11 @@ Training and applying regression models: `squared_error`, `poisson`, `gamma` and
 
 [fit](../python-reference/tboostregressor/fit.md)
 
+</div>
+
 ### [TBoostClassifier](../python-reference/tboostclassifier/index.md)
+
+<div class="tb-indent" markdown="block">
 
 **Class purpose**
 
@@ -25,6 +31,8 @@ more.
 **Method**
 
 [fit](../python-reference/tboostclassifier/fit.md)
+
+</div>
 
 ## Usage examples {#usage-examples}
 
